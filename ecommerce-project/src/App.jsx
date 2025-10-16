@@ -1,8 +1,12 @@
+import { Route, Routes } from 'react-router'
 import HomePage from './pages/HomePage.jsx'
 
 function App() {
   return (
-    <HomePage />
+    <Routes>
+      <Route index element={<HomePage />} />
+    </Routes>
+
   )
 }
 
